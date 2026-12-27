@@ -69,19 +69,19 @@ The global Employer of Record (EOR) and multi-country payroll market is valued a
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
 - **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
 
-  **The most mature open-source HR and payroll platform**—GPL-3.0, ~9,300 GitHub stars. **Payroll**: native payroll with salary structures and income tax slabs; **multi-currency payroll** with gross/net totals in both selected and company currency; `apply_regional_deductions` hook for localization apps. **Accounting**: connected accounting entries reconcile salary expenses without manual exports. **Pricing**: self-hosted free; **Frappe Cloud from $5/month**. **Best for**: organizations in the Frappe/ERPNext ecosystem wanting deep payroll with accounting integration—accepting that multi-country coverage depends on community localization packs.
+  **The most mature open-source HR and payroll platform**—GPL-3.0, ~9,300 GitHub_Stars. **Payroll**: native payroll with salary structures and income tax slabs; **multi-currency payroll** with gross/net totals in both selected and company currency; `apply_regional_deductions` hook for localization apps. **Accounting**: connected accounting entries reconcile salary expenses without manual exports. **Pricing**: self-hosted free; **Frappe Cloud from $5/month**. **Best for**: organizations in the Frappe/ERPNext ecosystem wanting deep payroll with accounting integration—accepting that multi-country coverage depends on community localization packs.
 
 - **[Horilla HRMS](https://github.com/horilla-opensource/horilla)** [![GitHub Repo stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
 
-  **Open-source Django/HTMX HRMS** (LGPL-2.1, ~1,600+ GitHub stars) with a v2 payroll engine, tax packs for India, US, and UK, batch runs, attendance tracking, and automatic payslips without feature paywalls. **Best for**: SMBs wanting a free, all-in-one HRMS with built-in payroll and country tax packs.
+  **Open-source Django/HTMX HRMS** (LGPL-2.1, ~1,600+ GitHub_Stars) with a v2 payroll engine, tax packs for India, US, and UK, batch runs, attendance tracking, and automatic payslips without feature paywalls. **Best for**: SMBs wanting a free, all-in-one HRMS with built-in payroll and country tax packs.
 
 - **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub Repo stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
 
-  **Long-standing open-source Core HRIS** (GPL-3.0, ~1,200+ GitHub stars) built on PHP/MySQL, widely used for personnel information management, leave, and attendance. **Note**: automated payroll processing is reserved for their commercial/enterprise tier. **Best for**: organizations needing a battle-tested open-source Core HR system.
+  **Long-standing open-source Core HRIS** (GPL-3.0, ~1,200+ GitHub_Stars) built on PHP/MySQL, widely used for personnel information management, leave, and attendance. **Note**: automated payroll processing is reserved for their commercial/enterprise tier. **Best for**: organizations needing a battle-tested open-source Core HR system.
 
 - **[Payroll Engine](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub Repo stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
 
