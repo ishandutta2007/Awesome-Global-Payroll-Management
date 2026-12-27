@@ -1,6 +1,14 @@
-# Awesome-Global-Payroll-Management
+![Awesome Global Payroll Management Banner](assets/banner.svg)
 
-## Top Global Payroll Management Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🌍 Awesome-Global-Payroll-Management
+
+## 🚀 Top Global Payroll Management Ecosystem
 
 
 
@@ -28,101 +36,64 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global Employer of Record (EOR) and multi-country payroll market is valued at approximately **$6.0B–$6.24B in 2026** (within a broader **$13.21B** global payroll outsourcing market) and is projected to grow at a **7%–10.5% CAGR** into the early 2030s. The sector is **moderately concentrated** and actively consolidating: while regional payroll bureaus and local compliance partners keep the lower-to-mid tier fragmented, high regulatory barriers and heavy venture funding have enabled a handful of global leaders (such as ADP, Deel, Rippling, Remote, and Papaya Global) to capture dominant enterprise market share.
 
-- [Disclaimer](#disclaimer)
+## ☁️ SaaS/Hosted Platforms
 
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[Deel](https://www.deel.com/)**  
-
-  **Global payroll across 130+ countries with built-in compliance**—**$29 per employee per month** for Deel Payroll: Global, with a **one-time setup implementation fee of $1,000 per entity** . **Native payroll engine** in **53 countries** delivering instant gross-to-net calculations and real-time payroll; in-country partners (ICPs) used only where the engine is not yet localized . **Treasury Services add-on** at **$10 per employee per month** manages global payroll funding and disbursement; **Payroll Connect add-on** at **$5 per employee per month** consolidates G2N reporting across multiple in-country vendors . **Best for**: companies wanting a unified platform for global payroll, EOR, and contractor management—verifying country-specific payroll availability before committing.
-
-
-
-- **[Rippling](https://www.rippling.com/)**  
-
-  **Global payroll across 185+ countries and 50+ currencies**—payroll priced at **$8 per employee per month billed annually** ($10 monthly) as an add-on to the core HRIS platform, which starts at **$8 per employee per month** . **Automated tax calculation and filing** globally, with a **100% accuracy guarantee** and indemnification against penalties caused by Rippling errors . **Unlimited off-cycle runs** at no cost for bonuses, corrections, and adjustments—though additional fees may apply in certain EOR jurisdictions relying on local payroll partners . **Best for**: companies wanting payroll, HR, and IT in one unified system with broad country coverage and native tax filing.
-
-
-
-- **[Papaya Global](https://www.papayaglobal.com/)**  
-
-  **Global payroll and EOR platform** covering **180+ countries**—EOR priced as a **flat fee per employee** (not percentage of salary), with a **contractual termination guarantee across 22 countries** including capped legal defense costs . **Papaya One** agentic knowledge base covers **95+ countries and all 50 US states** for compliance Q&A and contract review; Free plan available, Team at **$89/seat/month** (annual) . **Best for**: companies wanting flat-fee EOR pricing with contractual termination guarantees and agentic compliance tooling—accepting enterprise-grade configuration complexity.
+| Platform | Description & Coverage | Starting Pricing | Free Tier / Trial Limit | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[ADP Celergo](https://www.adp.com/)** | Multi-country payroll in 140+ countries with single system of record, global analytics, and HCM APIs; ADP GlobalView covers 40+ countries for large multinationals. | Custom enterprise quote (not publicly listed; varies by country count, headcount, and integrations) | No free tier or self-serve free trial (demo & consultation only) | ~$120B–$125B market cap (~$21.9B FY26 revenue) |
+| **[Deel](https://www.deel.com/)** | Global payroll across 130+ countries (native engine in 53), EOR, and contractor management. Includes Treasury Services ($10/emp/mo) and Payroll Connect ($5/emp/mo). | $29/employee/mo (Global Payroll + $1,000 one-time entity setup fee); $49/contractor/mo; $599/employee/mo (EOR) | Deel HR free forever up to 200 employees; no self-serve free trial for paid payroll/EOR | $17.3B valuation (~$1.4B–$1.5B ARR) |
+| **[Rippling](https://www.rippling.com/)** | Unified HR, IT, and Finance across 185+ countries and 50+ currencies with automated global tax calculation, filing, and unlimited off-cycle runs. | $8/employee/mo base platform + $8/employee/mo for Payroll (annual billing; $10/mo monthly) | No free tier or self-serve free trial (demo only) | $16.8B valuation ($1B+ ARR) |
+| **[Papaya Global](https://www.papayaglobal.com/)** | Global payroll and EOR across 180+ countries with flat-fee EOR, contractual termination guarantee in 22 countries, and Papaya One compliance AI. | $3.50/user/mo (Payments OS); $5/user/mo (Contractors); $29/employee/mo (Payroll Plus); $599/employee/mo (EOR) | No free tier or free trial for payroll/EOR; Papaya One has a Free plan (Team at $89/seat/mo) | $3.7B valuation ($100M+ ARR) |
+| **[Remote](https://remote.com/)** | Global payroll and EOR across 90+ countries with no setup/onboarding fees, no standard deposit, and FX rate locked per billing cycle. | $19/employee/mo (Global Payroll); $29/contractor/mo; $599/employee/mo (EOR, annual billing) | Free baseline HRIS platform (no base fee); no free trial for paid payroll/EOR | $3.0B valuation ($300M+ ARR) |
+| **[Oyster](https://www.oysterhr.com/)** | Global employment platform across 180+ countries and 140+ currencies with automated contract generation and compliance analyzers. | $29/contractor/mo; $599/employee/mo (EOR, annual billing) | 30-day free trial for Global Contractors (new customers); free Oyster Navigate cost/compliance tools; no free EOR tier | $1.2B valuation (~$96M–$130M est. revenue) |
+| **[Pebl (formerly Velocity Global)](https://www.pebl.io/)** | Global EOR and payroll across 185+ countries with broad employment licensing coverage and AI-first workforce management. | $399/employee/mo (EOR starting baseline); $60/contractor/mo | No free tier or free trial (paid contract required) | $1B+ unicorn-tier valuation ($500M+ funding raised) |
+| **[CloudPay](https://www.cloudpay.com/)** | Global payroll and payments across 140+ countries with CloudPay Navigator, Workday integration, and MCP AI data access. | Custom enterprise quote (varies by country count, headcount, and HCM integrations) | No free tier or self-serve free trial (demo only) | ~$480M valuation (~$125M+ contracted revenue) |
+| **[Multiplier](https://www.multiplier.com/)** | Global payroll and EOR in 150+ countries and 120+ currencies with 24-hour onboarding, SOC 2, and GDPR compliance. | $40/contractor/mo; $459/employee/mo (EOR Core annual, $499 monthly); $519/employee/mo (EOR Growth) | No free tier or free trial (demo only) | $400M valuation ($100M+ ARR) |
+| **[Safeguard Global](https://www.safeguardglobal.com/)** | Managed global payroll and EOR across 187 countries and territories with local expertise and quote-based enterprise support. | $5–$10/contractor/mo; $599–$699/employee/mo (EOR, quote-based, ~$499–$1,200/mo market range) | No free tier or free trial (demo & consultation only) | ~$364.6M est. annual revenue ($213M funding; valuation undisclosed) |
 
 
 
-- **[Remote](https://remote.com/)**  
+## 🛠️ Open-Source GitHub Projects
 
-  **Global payroll starting at $19 per employee per month** for entities you own—gross-to-net computed locally, tax filings and statutory contributions remitted per country, with time off, timesheets, and expenses synchronized . **EOR starting at $599 per employee per month** for annual contracts across **90+ countries** . **Critical pricing advantage**: **no setup or onboarding fees**, no standard deposit, and the Remote Platform is included at no extra cost on every plan . **FX rate locked for the billing cycle**—Remote absorbs exchange-rate movements during that period . **Best for**: teams wanting transparent, low-entry pricing with no setup fees and predictable FX—accepting a narrower country list than some competitors.
+Sorted by GitHub star count (descending):
 
-
-
-- **[CloudPay](https://www.cloudpay.com/)**  
-
-  **Global payroll and payments across 140+ countries**—named a **Leader in NelsonHall's 2026 Payroll Services NEAT** for the ninth consecutive year, in both Overall and Multi-Country Capability categories, citing advanced automation, deep Workday integration, and a mobile offering . **CloudPay Navigator** brings payroll and payments into one place; **MCP programme** enables secure connection of payroll data with AI tools . **Best for**: multinational organizations wanting unified global payroll with real-time visibility and AI-ready data access.
-
-
-
-- **[Safeguard Global](https://www.safeguardglobal.com/)**  
-
-  **Global payroll and EOR across 187 countries and territories**—EOR fee is **quoted per customer** (not published), with typical per-employee EOR fees running **$499 to $1,200 per month** as a market range . **Worked example**: one California software developer at the median wage costs **$188,144 per year before the EOR fee**, or **$194,132–$202,544** at the $499–$1,200 range—the quoted fee could move the total by about **$8,400/year for one hire** . **Best for**: SMBs and mid-market companies wanting managed global payroll with local expertise—accepting quote-based pricing and per-country fee variation.
-
-
-
-- **[Oyster](https://www.oysterhr.com/)**  
-
-  **Global employment platform**—EOR starting at **$699 per employee per month** across **180+ countries**; contractor management at **$29 per contractor per month**; payroll in **140+ currencies** . **Best for**: companies wanting compliant global hiring and payroll—accepting that country coverage and pricing vary by location.
-
-
-
-- **[Multiplier](https://www.multiplier.com/)**  
-
-  **Global payroll and EOR in 150+ countries**—EOR starting from **$275 per month**; freelancer management from **$40 per month** . **Pay teams in 120+ currencies**, onboard in **24 hours**, with **SOC 2 and GDPR compliance** . **Best for**: teams wanting multi-country payroll as one process with transparent upfront costs and fast onboarding.
-
-
-
-- **[Pebl (formerly Velocity Global)](https://www.pebl.io/)**  
-
-  **Global EOR and payroll across 185+ countries**—grounded in **10+ years of compliance leadership** and holding **more employment licenses than any other EOR**, consistently recognized by NelsonHall and Everest Group . **Best for**: organizations needing EOR and payroll in one platform with broad licensing coverage.
-
-
-
-- **[ADP Celergo](https://www.adp.com/)**  
-
-  **Multi-country payroll in 140+ countries**—single system of record, standardized processes, global analytics, and integration with popular HCM vendors via APIs . **ADP GlobalView Payroll** covers 40+ countries for large multinationals; **ADP Global Payroll** combines both . **Best for**: enterprises wanting a proven global payroll network with ADP-owned and managed partners.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Payroll Engine](https://github.com/Payroll-Engine/PayrollEngine)**  
-
-  **MIT-licensed framework for building multi-country, multi-industry payroll applications**—the most complete open-source artifact for **global payroll processing**. **Architecture**: business rules defined in configurable **regulation layers** that stack (base → country → industry → company) and can be overridden—separating business rules from application code. **Continuous payroll**: run at any time, not just month-end, with unlimited cancel/undo and automatic retrospective calculations. **Deployment**: embedded via **REST API** or Docker—pre-built images for linux/amd64 and linux/arm64 on GitHub Container Registry. **Key features**: regulation-based calculation with wage types and collectors, multiple payruns per period, company divisions, forecasts, instant payrun preview, Swagger/OpenAPI, .NET Client SDK. **Prerequisites**: Docker 20.10+ (for container setup) or SQL Server 2019+ (for source builds). **Best for**: software companies, payroll service providers, and enterprises wanting to build custom multi-country payroll applications on an MIT-licensed engine—accepting that regulation content must be authored per country.
-
-
-
-- **[Euron Open HRMS](https://github.com/euron-sde-team/euron-open-hrms)**  
-
-  **MIT-licensed, multi-tenant HRMS**—**24 built-in country packs** (India, US, and UK in depth) plus a generic engine making **119 countries selectable**. **Payroll features**: country rule packs, salary structures with CTC conventions, professional tax, gratuity, exit pay proration, salary-sheet import, payslip PDFs with QR verification, pay-run history, emailed payslips. **Security**: AES-256-GCM per field, per-workspace data keys wrapped by KMS, crypto-shredding on purge. **Deployment**: Terraform provisions AWS (VPC, RDS, KMS, SES, ECS Fargate) in one command; `make up` runs local emulators for development. **Best for**: organizations wanting a self-hosted, multi-tenant HRMS with broad country-pack coverage and visible security engineering—accepting that payroll depth varies by country.
-
-
-
-- **[Frappe HR](https://github.com/frappe/hrms)**  
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
 
   **The most mature open-source HR and payroll platform**—GPL-3.0, ~9,300 GitHub stars. **Payroll**: native payroll with salary structures and income tax slabs; **multi-currency payroll** with gross/net totals in both selected and company currency; `apply_regional_deductions` hook for localization apps. **Accounting**: connected accounting entries reconcile salary expenses without manual exports. **Pricing**: self-hosted free; **Frappe Cloud from $5/month**. **Best for**: organizations in the Frappe/ERPNext ecosystem wanting deep payroll with accounting integration—accepting that multi-country coverage depends on community localization packs.
+
+- **[Horilla HRMS](https://github.com/horilla-opensource/horilla)** [![GitHub Repo stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+
+  **Open-source Django/HTMX HRMS** (LGPL-2.1, ~1,600+ GitHub stars) with a v2 payroll engine, tax packs for India, US, and UK, batch runs, attendance tracking, and automatic payslips without feature paywalls. **Best for**: SMBs wanting a free, all-in-one HRMS with built-in payroll and country tax packs.
+
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub Repo stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+
+  **Long-standing open-source Core HRIS** (GPL-3.0, ~1,200+ GitHub stars) built on PHP/MySQL, widely used for personnel information management, leave, and attendance. **Note**: automated payroll processing is reserved for their commercial/enterprise tier. **Best for**: organizations needing a battle-tested open-source Core HR system.
+
+- **[Payroll Engine](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub Repo stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
+
+  **MIT-licensed framework for building multi-country, multi-industry payroll applications**—the most complete open-source artifact for **global payroll processing**. **Architecture**: business rules defined in configurable **regulation layers** that stack (base → country → industry → company) and can be overridden—separating business rules from application code. **Continuous payroll**: run at any time, not just month-end, with unlimited cancel/undo and automatic retrospective calculations. **Deployment**: embedded via **REST API** or Docker. **Best for**: software companies and payroll providers building custom multi-country payroll engines.
+
+- **[IceHrm](https://github.com/gamonoid/icehrm)** [![GitHub Repo stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
+
+  **Modular PHP/MySQL HRMS** (GPL-3.0) designed for small-to-midsize businesses with leave, attendance, time tracking, and salary component management (full automated payroll runs available in IceHrmPro/Cloud). **Best for**: SMBs seeking a clean, lightweight HR and attendance portal.
+
+- **[Euron Open HRMS](https://github.com/euron-sde-team/euron-open-hrms)** [![GitHub Repo stars](https://img.shields.io/github/stars/euron-sde-team/euron-open-hrms?style=social&color=white)](https://github.com/euron-sde-team/euron-open-hrms/stargazers)  
+
+  **MIT-licensed, multi-tenant HRMS**—**24 built-in country packs** (India, US, and UK in depth) plus a generic engine making **119 countries selectable**. **Payroll features**: country rule packs, salary structures with CTC conventions, professional tax, gratuity, exit pay proration, and payslip PDFs with QR verification. **Security**: AES-256-GCM per field, KMS-wrapped keys, Terraform AWS deployment. **Best for**: organizations wanting a self-hosted, multi-tenant HRMS with broad country-pack coverage.
 
 
 
@@ -144,7 +115,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -162,7 +133,21 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Payroll-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Payroll-Management&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Global Payroll Management**! 🙌  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing updates
+- 📢 **Sharing** it with your team or community
+
+☕ **Buy me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007).
+
+## ⚠️ Disclaimer
 
 
 
